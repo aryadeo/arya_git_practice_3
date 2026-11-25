@@ -1,7 +1,7 @@
 ﻿# Deployment notes
 
 - Application: device-registry
-- Port: 8080 (behind the proxy)
+- Port: 8000 (uvicorn)
 - Heartbeat timeout: 120 seconds
 - Health check path: /health
 - Allowed cities: pune, mumbai, delhi
